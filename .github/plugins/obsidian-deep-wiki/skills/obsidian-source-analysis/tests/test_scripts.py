@@ -9,10 +9,33 @@ from pathlib import Path
 
 
 SCRIPT_DIR = Path(__file__).resolve().parents[1] / "scripts"
+SKILL_ROOT = Path(__file__).resolve().parents[1]
+SKILLS_ROOT = SKILL_ROOT.parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
 import collect_repo_snapshot as snapshot  # noqa: E402
 import validate_obsidian_output as validator  # noqa: E402
+
+
+class SkillPolicyTests(unittest.TestCase):
+    def test_diagram_design_is_primary_and_mermaid_is_availability_fallback(self) -> None:
+        orchestrator = (SKILL_ROOT / "SKILL.md").read_text(encoding="utf-8")
+        writer = (SKILLS_ROOT / "obsidian-note-writer" / "SKILL.md").read_text(
+            encoding="utf-8"
+        )
+
+        self.assertIn("Prefer `$diagram-design`", orchestrator)
+        self.assertIn("If `$diagram-design` is unavailable", writer)
+        self.assertIn("Do not use Mermaid as a silent fallback", writer)
+
+    def test_diagram_content_and_style_evidence_stay_separate(self) -> None:
+        researcher = (
+            SKILLS_ROOT / "obsidian-source-researcher" / "SKILL.md"
+        ).read_text(encoding="utf-8")
+
+        self.assertIn("Content packet", researcher)
+        self.assertIn("Style packet", researcher)
+        self.assertIn("do not use branding evidence to infer runtime structure", researcher)
 
 
 class SnapshotTests(unittest.TestCase):

@@ -26,7 +26,7 @@ Each chapter plan must answer:
 | Contracts | Inputs, outputs, state owner, mutations, and external boundaries |
 | Failure | Errors, cancellation, retry, cleanup, persistence, and recovery |
 | Tests | Specific tests and honest execution status to establish |
-| Visualization | Diagram/table only when it improves comprehension |
+| Visualization | Diagram/table only when it improves comprehension; for a diagram record content evidence, Diagram Design type, complexity budget, style sources/confidence, and Mermaid availability fallback |
 | Completion | Observable evidence required before the chapter is considered grounded |
 
 ## Sizing

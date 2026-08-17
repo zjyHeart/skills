@@ -18,7 +18,19 @@ Convert approved research into navigable Obsidian notes without weakening eviden
 7. Separate source facts, official documentation, external material, inference, and unknowns.
 8. Add sparse WikiLinks only when the target exists in the planned note set or vault.
 9. Add tables for exact mappings and diagrams for multi-step flows, branching, state, or hierarchy. Do not satisfy diagram quotas.
-10. Run the validator and repair deterministic failures before handoff.
+10. For every accepted diagram, use its content and style evidence packets and apply the diagram rules below.
+11. Run the Markdown validator and the selected diagram engine's checks; repair deterministic failures before handoff.
+
+## Diagram Rules
+
+- Prefer `$diagram-design` when it is available. Select the semantic pattern and visual type from the evidenced relationship, then follow the matching reference, complexity budget, accessibility contract, and self-check.
+- Match repository style only from recorded evidence. Preserve exact architecture and call-flow semantics even when adapting palette, typography, shapes, spacing, density, or light/dark treatment.
+- Use Diagram Design's default style and label it as default when style evidence is weak or absent. Do not claim a repository or brand match from a logo color alone.
+- Write diagram assets only to `diagrams/` inside the approved output folder. Link standalone HTML with a relative Markdown link. Embed SVG or PNG only when it was explicitly requested and exported under `$diagram-design` rules.
+- Do not create or change `.diagram-design`, shared profiles, or the installed Diagram Design style guide without explicit user approval.
+- If `$diagram-design` is unavailable, use a fenced `mermaid` block in the note. Preserve the same source-grounded topology and use reliable repository-derived theme variables when supported; otherwise keep Mermaid defaults.
+- Do not use Mermaid as a silent fallback for a failed Diagram Design validation. Repair the artifact or disclose the unresolved failure.
+- State the diagram engine, style source, and whether the result is exact, approximate, default, or fallback in the note or source index.
 
 ## Obsidian Rules
 

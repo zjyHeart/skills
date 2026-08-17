@@ -17,7 +17,8 @@ Produce an evidence packet, not a file-name summary. Read implementations and fo
 6. Inspect CI to learn which commands are configured; do not claim CI or tests passed unless they were actually run and their output was observed.
 7. Verify schema and type declarations against runtime producers and consumers.
 8. Build pinned GitHub citations with the exact 40-character commit and narrow line ranges.
-9. Report confidence, contradictions, unexplored areas, and remaining questions.
+9. For every planned diagram, build a diagram evidence packet that maps each node, edge, label, group, and boundary to source evidence. Separately record repository-owned visual-style evidence and confidence; do not use branding evidence to infer runtime structure.
+10. Report confidence, contradictions, unexplored areas, and remaining questions.
 
 ## Evidence Classes
 
@@ -44,3 +45,13 @@ For each important behavior, capture:
 - test coverage and observed execution status.
 
 Use [references/evidence-standard.md](references/evidence-standard.md) for citation and evidence requirements.
+
+## Diagram Evidence
+
+Keep diagram content and presentation evidence separate:
+
+- **Content packet** — node names, ordered edges, direction, conditions, state boundaries, external systems, and citations.
+- **Style packet** — source paths or URLs for design tokens, documentation styles, existing diagrams, logos, or screenshots; extracted palette, typography, shape/density cues; and confidence.
+- **Unknowns** — relationships or style choices that the repository does not establish.
+
+Do not include an edge merely to make the layout symmetrical. Do not turn directory adjacency, visual proximity, or a README claim into a runtime connection.

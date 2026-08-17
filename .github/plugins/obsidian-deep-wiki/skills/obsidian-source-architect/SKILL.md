@@ -10,7 +10,7 @@ Turn a repository into a bounded research plan before prose is written. The plan
 ## Workflow
 
 1. Resolve the repository root, canonical remote, exact 40-character commit, current/default branch, and approved output folder.
-2. Inspect the README, manifests, tracked tree, executable entry points, tests, CI, recent commits, and architecture notes.
+2. Inspect the README, manifests, tracked tree, executable entry points, tests, CI, recent commits, architecture notes, and repository-owned visual evidence such as design tokens, documentation styles, diagrams, logos, or screenshots.
 3. Identify runtime units: entry points, core/domain logic, adapters, persistence, interfaces, and extensions.
 4. Build a chapter plan:
    - small repository: 4–6 chapters;
@@ -22,7 +22,7 @@ Turn a repository into a bounded research plan before prose is written. The plan
    - concrete source files and symbols to inspect;
    - at least one call path or data path to trace;
    - state, failure, cancellation, persistence, and test evidence to check;
-   - a visualization only when it clarifies a real relationship;
+   - a visualization only when it clarifies a real relationship, including its evidence-grounded nodes and edges, Diagram Design visual type, complexity budget, style sources and confidence, and Mermaid fallback status;
    - a completion criterion.
 7. Stop and report unknowns when the plan cannot be grounded in inspected source.
 
@@ -33,6 +33,8 @@ Turn a repository into a bounded research plan before prose is written. The plan
 - Treat README, roadmap, release, and issue statements as claims until the implementation confirms them.
 - Do not infer architecture only from directory names.
 - Label conceptual diagrams as conceptual; never present them as import direction.
+- Keep diagram topology and labels source-grounded. Repository style evidence may change palette, typography, shapes, and density, but never relationships or evidence status.
+- Prefer `$diagram-design` for every accepted architecture, flow, sequence, state, hierarchy, or data-model diagram. Plan Mermaid only as an availability fallback, not as a parallel duplicate.
 - Inventory an existing vault by title and path first. Read only a small related set needed to preserve conventions and avoid collisions.
 - Do not create MOCs in clipping or raw-material folders unless explicitly requested.
 - Keep every planned write inside the approved output folder.
@@ -40,4 +42,4 @@ Turn a repository into a bounded research plan before prose is written. The plan
 
 ## Deliverable
 
-Return a compact repository brief, the exact citation base, a chapter table, and an explicit list of unknown or uninspected areas. Use [references/chapter-planning.md](references/chapter-planning.md) as the acceptance checklist.
+Return a compact repository brief, the exact citation base, a repository visual-style brief, a chapter table, and an explicit list of unknown or uninspected areas. Use [references/chapter-planning.md](references/chapter-planning.md) as the acceptance checklist.
