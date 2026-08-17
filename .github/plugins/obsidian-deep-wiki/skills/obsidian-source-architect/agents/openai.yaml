@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Source Architect"
+  short_description: "Plan evidence-based source analysis for Obsidian"
+  default_prompt: "Use $obsidian-source-architect to plan a source-grounded Obsidian analysis for this repository."

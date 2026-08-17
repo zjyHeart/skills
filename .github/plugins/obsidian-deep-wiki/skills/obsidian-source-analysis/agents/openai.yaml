@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Source Analysis"
+  short_description: "Generate a complete commit-pinned Obsidian code wiki"
+  default_prompt: "Use $obsidian-source-analysis to analyze this repository and generate a validated Obsidian source wiki."
