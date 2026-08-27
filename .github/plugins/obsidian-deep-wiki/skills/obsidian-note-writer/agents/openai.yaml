@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Source Note Writer"
+  short_description: "Write navigable Obsidian source-analysis notes"
+  default_prompt: "Use $obsidian-note-writer to turn verified repository findings into linked Obsidian notes."

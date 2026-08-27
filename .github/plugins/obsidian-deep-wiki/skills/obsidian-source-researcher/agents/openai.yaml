@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Source Researcher"
+  short_description: "Trace real code paths with pinned source evidence"
+  default_prompt: "Use $obsidian-source-researcher to trace this repository topic through the actual implementation."

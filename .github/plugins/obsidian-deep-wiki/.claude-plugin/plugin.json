@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-deep-wiki",
+  "description": "Commit-pinned, evidence-first source analysis for Obsidian vaults with MOCs, linked chapters, and deterministic validation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "zjyHeart"
+  },
+  "homepage": "https://github.com/zjyHeart/skills/tree/main/.github/plugins/obsidian-deep-wiki",
+  "repository": "https://github.com/zjyHeart/skills",
+  "license": "MIT"
+}
