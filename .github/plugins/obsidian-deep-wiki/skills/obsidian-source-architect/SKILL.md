@@ -22,7 +22,7 @@ Turn a repository into a bounded research plan before prose is written. The plan
    - concrete source files and symbols to inspect;
    - at least one call path or data path to trace;
    - state, failure, cancellation, persistence, and test evidence to check;
-   - a visualization only when it clarifies a real relationship, including its evidence-grounded nodes and edges, Diagram Design visual type, complexity budget, style sources and confidence, and Mermaid fallback status;
+   - a visualization only when it clarifies a real relationship, including its evidence-grounded nodes and edges, selected engine and type, complexity budget, style sources and confidence, and Mermaid fallback status;
    - a completion criterion.
 7. Stop and report unknowns when the plan cannot be grounded in inspected source.
 
@@ -34,7 +34,7 @@ Turn a repository into a bounded research plan before prose is written. The plan
 - Do not infer architecture only from directory names.
 - Label conceptual diagrams as conceptual; never present them as import direction.
 - Keep diagram topology and labels source-grounded. Repository style evidence may change palette, typography, shapes, and density, but never relationships or evidence status.
-- Prefer `$diagram-design` for every accepted architecture, flow, sequence, state, hierarchy, or data-model diagram. Plan Mermaid only as an availability fallback, not as a parallel duplicate.
+- For a macro source-analysis view—system overview, end-to-end data/request flow, cross-service/API main path, or multi-unit lifecycle—plan `$archify` with the matching architecture, dataflow, workflow, sequence, or lifecycle type. For a focused chapter-level relationship or inline note figure, plan `$diagram-design`. Plan Mermaid only as an availability fallback, not as a parallel duplicate.
 - Inventory an existing vault by title and path first. Read only a small related set needed to preserve conventions and avoid collisions.
 - Do not create MOCs in clipping or raw-material folders unless explicitly requested.
 - Keep every planned write inside the approved output folder.

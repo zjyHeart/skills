@@ -18,15 +18,16 @@ import validate_obsidian_output as validator  # noqa: E402
 
 
 class SkillPolicyTests(unittest.TestCase):
-    def test_diagram_design_is_primary_and_mermaid_is_availability_fallback(self) -> None:
+    def test_archify_is_macro_primary_and_mermaid_is_selected_engine_fallback(self) -> None:
         orchestrator = (SKILL_ROOT / "SKILL.md").read_text(encoding="utf-8")
         writer = (SKILLS_ROOT / "obsidian-note-writer" / "SKILL.md").read_text(
             encoding="utf-8"
         )
 
-        self.assertIn("Prefer `$diagram-design`", orchestrator)
-        self.assertIn("If `$diagram-design` is unavailable", writer)
-        self.assertIn("Do not use Mermaid as a silent fallback", writer)
+        self.assertIn("Route source-grounded macro diagrams to `$archify`", orchestrator)
+        self.assertIn("Use `$diagram-design` for focused chapter-level diagrams", orchestrator)
+        self.assertIn("If the selected engine is unavailable", writer)
+        self.assertIn("Archify or Diagram Design validation", writer)
 
     def test_diagram_content_and_style_evidence_stay_separate(self) -> None:
         researcher = (

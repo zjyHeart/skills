@@ -23,13 +23,15 @@ Convert approved research into navigable Obsidian notes without weakening eviden
 
 ## Diagram Rules
 
-- Prefer `$diagram-design` when it is available. Select the semantic pattern and visual type from the evidenced relationship, then follow the matching reference, complexity budget, accessibility contract, and self-check.
+- Choose the engine from reading scope. Use `$archify` for a source-grounded system overview, end-to-end data/request flow, cross-service/API main path, or lifecycle spanning multiple runtime units. Use `$diagram-design` for a focused chapter-level relationship, local module or function path, Agent-loop detail, data structure, or an inline note figure. Do not create diagrams that merely repeat prose.
+- For `$archify`, choose the matching architecture, workflow, sequence, dataflow, or lifecycle type; keep a bounded main path, place the typed JSON specification and delivered self-contained HTML in `diagrams/`, then link the HTML relatively from the note. Run Archify `validate`, final `deliver`, and `visual-check`; record the receipt and truthful visual-review status. Automated screenshots are evidence, not a visual-review pass.
+- For `$diagram-design`, select the semantic pattern and visual type from the evidenced relationship, then follow the matching reference, complexity budget, accessibility contract, and self-check.
 - Match repository style only from recorded evidence. Preserve exact architecture and call-flow semantics even when adapting palette, typography, shapes, spacing, density, or light/dark treatment.
 - Use Diagram Design's default style and label it as default when style evidence is weak or absent. Do not claim a repository or brand match from a logo color alone.
-- Write diagram assets only to `diagrams/` inside the approved output folder. Link standalone HTML with a relative Markdown link. Embed SVG or PNG only when it was explicitly requested and exported under `$diagram-design` rules.
+- Write diagram assets only to `diagrams/` inside the approved output folder. Link standalone Archify HTML with a relative Markdown link. Embed SVG or PNG only when it was explicitly requested and exported under the selected engine's rules; do not maintain duplicate diagram engines for the same topology by default.
 - Do not create or change `.diagram-design`, shared profiles, or the installed Diagram Design style guide without explicit user approval.
-- If `$diagram-design` is unavailable, use a fenced `mermaid` block in the note. Preserve the same source-grounded topology and use reliable repository-derived theme variables when supported; otherwise keep Mermaid defaults.
-- Do not use Mermaid as a silent fallback for a failed Diagram Design validation. Repair the artifact or disclose the unresolved failure.
+- If the selected engine is unavailable, use a fenced `mermaid` block in the note. Preserve the same source-grounded topology and use reliable repository-derived theme variables when supported; otherwise keep Mermaid defaults.
+- Do not use Mermaid as a silent fallback for a failed Archify or Diagram Design validation. Repair the artifact or disclose the unresolved failure.
 - State the diagram engine, style source, and whether the result is exact, approximate, default, or fallback in the note or source index.
 
 ## Obsidian Rules

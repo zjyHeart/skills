@@ -34,11 +34,11 @@ Place optional diagram artifacts in an output-local `diagrams/` directory; do no
 
 ## Diagram Integration
 
-- Prefer `$diagram-design` when available and create only diagrams justified by the evidence packet.
-- Keep standalone HTML under `diagrams/` and reference it with a relative Markdown link.
-- Embed exported SVG or PNG only when the user requested that format and the export follows Diagram Design rules.
-- Use a fenced `mermaid` block only when `$diagram-design` is unavailable. Do not maintain duplicate Diagram Design and Mermaid versions by default.
-- Record the engine, repository style sources, confidence, and fallback/default status in the relevant note or source index.
+- Route by scope: use `$archify` for source-grounded system overviews, end-to-end data/request flows, cross-service/API main paths, and multi-unit lifecycles; use `$diagram-design` for focused chapter-level or inline-note diagrams.
+- For Archify, store both the typed JSON specification and delivered standalone HTML under `diagrams/`; reference the HTML with a relative Markdown link. Its validation receipt and visual-review status must be recorded, and automated capture alone is not a visual-review pass.
+- For Diagram Design, keep assets under `diagrams/` and follow its required checks. Embed SVG or PNG only when the user requested that format and the selected engine permits it.
+- Use a fenced `mermaid` block only when the selected diagram engine is unavailable. Do not maintain duplicate Archify, Diagram Design, and Mermaid versions of the same topology by default.
+- Record the engine, diagram type, evidence scope, repository style sources, confidence, and fallback/default status in the relevant note or source index.
 - Keep content evidence separate from style evidence. Presentation choices must not change nodes, edges, direction, conditions, or evidence classification.
 
 ## Evidence Presentation
@@ -65,6 +65,6 @@ Before handoff, check:
 - no placeholders;
 - GitHub `/blob/` source links pinned to a 40-character commit;
 - all created paths are inside the approved output folder.
-- every linked diagram asset exists and every generated Diagram Design artifact passed its required checks or has a disclosed failure.
+- every linked diagram asset exists; every Diagram Design artifact passed its required checks or has a disclosed failure; and every Archify artifact has a successful `validate` and `deliver` receipt plus a truthful `visual-check`/visual-review status.
 
 Report the command and observed result. Rendering in Obsidian is not a substitute for deterministic checks.

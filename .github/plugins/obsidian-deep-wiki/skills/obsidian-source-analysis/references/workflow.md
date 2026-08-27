@@ -6,7 +6,7 @@ Resolve the repository and output boundary. Run the read-only snapshot script. I
 
 ## Phase 2 — Architecture Plan
 
-Build the MOC, source index, chapter plan, and repository visual-style brief. Gate: every chapter has a concrete question, source targets, call/data path, failure/state/test evidence, useful visualization decision, diagram type and complexity budget when applicable, style sources and confidence, and completion criterion.
+Build the MOC, source index, chapter plan, and repository visual-style brief. Gate: every chapter has a concrete question, source targets, call/data path, failure/state/test evidence, useful visualization decision, selected engine and type, complexity budget when applicable, style sources and confidence, and completion criterion.
 
 ## Phase 3 — Research
 
@@ -14,7 +14,7 @@ Create one evidence packet per chapter and separate content/style packets for ev
 
 ## Phase 4 — Writing
 
-Inventory the destination, select templates, and create notes and diagram assets only within the approved folder. Prefer `$diagram-design`; use Mermaid only when that Skill is unavailable. Gate: the MOC provides a main reading path, every material implementation claim is source-grounded, each diagram reports its engine and style source, and all Diagram Design checks pass or unresolved failures are explicit.
+Inventory the destination, select templates, and create notes and diagram assets only within the approved folder. Route macro system/data/API/lifecycle views to `$archify` and focused note diagrams to `$diagram-design`; use Mermaid only when the selected engine is unavailable. Gate: the MOC provides a main reading path, every material implementation claim is source-grounded, each diagram reports its engine and style source, and all selected-engine checks pass or unresolved failures are explicit. Archify handoffs include `validate`, `deliver`, and truthful visual-review status.
 
 ## Phase 5 — Validation
 
@@ -27,7 +27,7 @@ Report:
 - local root, canonical remote, and commit analyzed;
 - output folder;
 - files created, skipped, or left unchanged;
-- diagram files, engine, style sources, confidence, and any Mermaid fallback;
+- diagram files, engine, type, evidence scope, style sources, confidence, Archify receipt/visual-review status when applicable, and any Mermaid fallback;
 - validation commands and observed results;
 - test commands and observed results;
 - configured or inspected but unexecuted tests;
